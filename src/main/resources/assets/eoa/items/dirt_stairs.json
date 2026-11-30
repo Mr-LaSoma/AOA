@@ -1,0 +1,6 @@
+{
+    "model": {
+        "type": "minecraft:model",
+        "model": "eoa:block/dirt_stairs"
+    }
+}
