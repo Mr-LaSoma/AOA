@@ -2,18 +2,31 @@ package io.github.mrlasoma.eoa;
 
 import net.neoforged.fml.ModContainer;
 
-// EOAConfig is the class that contains all the configurations
-// or config variables of the EOA (everything of anything) mod.
+/**
+ * Holds the global constants and the configuration of the EOA
+ * (Everything Of Anything) mod.
+ */
 public class EOAConfig {
 
-    // MOD_ID of the EOA mod.
-    // This is the global identifier of the mod, and should be
-    // equal to the grandle.proprieties one.
+    /**
+     * Unique identifier of the mod.
+     * <p>
+     * Must match the {@code mod_id} declared in {@code gradle.properties}
+     * and in {@code neoforge.mods.toml}.
+     */
     public static final String MOD_ID = "eoa";
 
-    private EOAConfig() {}
+    private EOAConfig() {
+    }
 
-    // Setups the configuration of the mod when the mod is constructed,
-    // this should be called inside the builder of the mod class.
-    public static void attach(ModContainer container) {}
+    /**
+     * Sets up the configuration of the mod.
+     * <p>
+     * Called from the mod constructor, before any registry or feature is
+     * initialized.
+     *
+     * @param container the mod container the configuration is bound to
+     */
+    public static void attach(ModContainer container) {
+    }
 }
